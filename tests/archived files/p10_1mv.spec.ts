@@ -28,6 +28,7 @@ test('Dynamic Row Selection and Form Filling', async ({ page }) => {
 
   // 4. Loop through each row
   for (let i = 0; i < rowCount; i++) {
+    i=0
     const currentRow = rowLocator.nth(i);
 
     // Extract Part Number from the current row

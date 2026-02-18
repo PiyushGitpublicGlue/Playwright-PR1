@@ -18,7 +18,7 @@ test.skip('get started link', async ({ page }) => {
 });
 
 test('p10 login',async ({page})=>{
-  await page.goto("http://10.131.73.72:5000")
+  await page.goto("http://10.131.73.11:5000")
   await page.locator("#username").fill("root")
   await page.locator("#password").fill("panasonic123")
   await page.locator("#submit").click()
